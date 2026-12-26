@@ -6,10 +6,6 @@
 #include <time.h>
 #include <unistd.h>
 
-/** Example of uasage:
- * 
- */
-
 /* Full name of the system from the two-letter prefix */
 static const char *system_name(const char *talker)
 {
@@ -80,8 +76,7 @@ static void refresh(char *line)
 		show(line);
 }
 
-int main(void)
-{
+int main(int argc, char **argv){
 
 	printf("Please, press power on for 3 seconds and connect the GPS antenna\n");
 	printf("SIM868 Logic Analog scanning space...\n");
